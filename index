@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ángel D. Medina Figueroa | Ingeniería de Computadoras</title>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f7f9fb;--tx:#132231;--mu:#4d6072;--ac:#00695c;--ln:#cbd6df;color-scheme:light}
+@media(prefers-color-scheme:dark){:root{--bg:#0e1a24;--tx:#e8eef3;--mu:#a6b6c4;--ac:#4fd1b5;--ln:#2a3d4e;color-scheme:dark}}
+body{margin:0;background:var(--bg);color:var(--tx);font:1.05rem/1.6 "Source Sans 3",sans-serif}
+main{max-width:52rem;margin:auto;padding:2rem 1.25rem}
+h1,h2,h3{font-family:"Space Grotesk",sans-serif;line-height:1.15;margin:0 0 .5rem}
+h1{font-size:clamp(2.4rem,9vw,4.2rem)}
+h3{font-size:1.05rem}
+header{padding:2rem 0 2.5rem;border-bottom:6px solid var(--ac)}
+a{color:var(--ac);font-weight:600;overflow-wrap:anywhere}
+section{display:grid;grid-template-columns:11rem 1fr;gap:1rem;padding:2rem 0;border-bottom:1px solid var(--ln)}
+h2{font-size:1.25rem;color:var(--ac)}
+p{margin:0 0 .8rem}ul{margin:0;padding-left:1.1rem}
+.mu{color:var(--mu)}blockquote{margin:0 0 .8rem;font-size:1.25rem}
+@media(max-width:36rem){section{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<main>
+<header>
+<h1>Ángel D. Medina Figueroa</h1>
+<p>Estudiante de Ingeniería de Computadoras en la UAGM Gurabo</p>
+<p><a href="mailto:fdavidangel28@gmail.com">fdavidangel28@gmail.com</a><br><a href="tel:+17872280914">787-228-0914</a></p>
+<p><a href="Resume-Angel-Medina.pdf" download>Descargar resume (PDF)</a></p>
+</header>
+<section><h2>Perfil</h2><div><p>Soy estudiante de segundo año de Ingeniería de Computadoras. Mi meta es continuar mi carrera universitaria y conseguir un internado o empleo donde pueda aplicar lo que aprendo y seguir creciendo. A largo plazo, aspiro a establecer mi propia empresa.</p></div></section>
+<section><h2>Educación</h2><div>
+<h3>Ingeniería de Computadoras</h3><p class="mu">UAGM Gurabo, segundo año</p>
+<h3>Escuela Ramón Power y Giralt, Las Piedras</h3><p class="mu">Escuela superior, promedio 3.5</p>
+<p>Cursos: diseño de páginas web, publicaciones digitales, contabilidad básica, manejo de teclado y preparación universitaria.</p></div></section>
+<section><h2>Destrezas</h2><div><ul>
+<li>Conocimiento básico de Visual Studio y Visual Basic</li>
+<li>Conocimiento básico de Word, Excel y PowerPoint</li>
+<li>Conocimiento básico de Adobe Photoshop</li>
+<li>Buen dominio de las matemáticas</li></ul>
+<p style="margin-top:.8rem">Adaptabilidad, aprendizaje rápido, liderazgo, colaboración, perseverancia, compromiso y puntualidad.</p></div></section>
+<section><h2>Experiencia</h2><div><h3>Ayudante de construcción y gypsum board</h3><p class="mu">Junio 2018 a enero 2021</p><p>Ayudé a construir interiores de casas y aprendí cómo es el trabajo en esa área.</p></div></section>
+<section><h2>Voluntariado</h2><div><ul><li>Asistente de contabilidad</li><li>Inventario y organización de mercancía</li><li>Entrega de compras y alimentos a personas necesitadas</li></ul></div></section>
+<section><h2>Recomendación</h2><div>
+<blockquote>“siempre ha mostrado valores como respeto, compañerismo y positivismo”</blockquote>
+<p class="mu">Wilfredo “Fredito” Rodríguez, dirigente, Escuela Ramón Power y Giralt</p>
+<p><a href="carta-recomendacion.pdf">Leer la carta completa (PDF)</a></p></div></section>
+</main>
+</body>
+</html>
